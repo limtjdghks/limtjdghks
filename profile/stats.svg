@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">SeongHwan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1224, Total PRs: 403, Total Issues: 235, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1225, Total PRs: 404, Total Issues: 242, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.0021202091073;
+        stroke-dashoffset: 89.98951479051638;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >403</text>
+      >404</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >235</text>
+      >242</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
